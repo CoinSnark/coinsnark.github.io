@@ -1,0 +1,74 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: CoinSnark
+  structure:
+    - type: section
+      key: section-api
+      title: API
+      path: api
+      children:
+        - type: space
+          key: space-api-architecture
+          title: Architecture
+          path: architecture
+          default: true
+          content:
+            directory: ./api
+        - type: space
+          key: space-api-endpoints
+          title: Endpoints
+          path: endpoints
+          content:
+            directory: ./api
+        - type: space
+          key: space-api-go
+          title: Go Implementation
+          path: go
+          content:
+            directory: ./api/go
+        - type: space
+          key: space-api-python-flask
+          title: Python Flask Implementation
+          path: python-flask
+          content:
+            directory: ./api/python-flask
+
+    - type: section
+      key: section-integrations
+      title: Integrations
+      path: integrations
+      children:
+        - type: space
+          key: space-integrations-external
+          title: External APIs
+          path: external-apis
+          default: true
+          content:
+            directory: ./integrations
+
+    - type: section
+      key: section-frontend
+      title: Frontend
+      path: frontend
+      children:
+        - type: space
+          key: space-frontend-gitpage
+          title: GitPage
+          path: gitpage
+          default: true
+          content:
+            directory: ./frontend
+
+    - type: section
+      key: section-about
+      title: About
+      path: about
+      default: true
+      children:
+        - type: space
+          key: space-about-coinsnark
+          title: About CoinSnark
+          path: coinsnark
+          default: true
+          content:
+            directory: ./coinsnark
