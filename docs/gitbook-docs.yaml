@@ -32,7 +32,6 @@ site:
           path: python-flask
           content:
             directory: ./api/python-flask
-
     - type: section
       key: section-integrations
       title: Integrations
@@ -45,7 +44,6 @@ site:
           default: true
           content:
             directory: ./integrations
-
     - type: section
       key: section-frontend
       title: Frontend
@@ -58,7 +56,6 @@ site:
           default: true
           content:
             directory: ./frontend
-
     - type: section
       key: section-about
       title: About
