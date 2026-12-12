@@ -1,3 +1,5 @@
+[![pages-build-deployment](https://github.com/CoinSnark/coinsnark.github.io/actions/workflows/pages/pages-build-deployment/badge.svg)](https://github.com/CoinSnark/coinsnark.github.io/actions/workflows/pages/pages-build-deployment)
+
 # CoinSnark Frontend
 
 ## Description
